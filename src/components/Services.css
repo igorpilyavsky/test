@@ -1,0 +1,110 @@
+.services__header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-xl);
+}
+
+.services__intro {
+  max-width: 54ch;
+  margin-top: var(--space-xs);
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+/* Matches Figma PackageCard Component Set */
+.package-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding: var(--space-xl) var(--space-lg);
+  background-color: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.package-card:hover {
+  border-color: var(--color-border-default);
+}
+
+.package-card--featured {
+  border: 1.5px solid var(--color-accent-primary);
+  box-shadow: var(--shadow-soft);
+}
+
+.package-card--featured:hover {
+  border-color: var(--color-accent-hover);
+}
+
+.package-card__top {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.package-card__price {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--color-text-primary);
+  margin-top: var(--space-2xs);
+}
+
+.package-card__duration {
+  font-size: var(--text-body-sm);
+  color: var(--color-text-muted);
+}
+
+.package-card__divider {
+  border: none;
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.package-card__features {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  flex: 1;
+  margin-bottom: var(--space-sm);
+}
+
+.package-card__feature {
+  position: relative;
+  padding-left: var(--space-md);
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+}
+
+.package-card__feature::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 5px;
+  height: 5px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-accent-primary);
+}
+
+@media (min-width: 768px) {
+  .services__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .services__header {
+    margin-bottom: var(--space-2xl);
+  }
+
+  .services__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

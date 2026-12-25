@@ -1,0 +1,131 @@
+.contact__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+  align-items: start;
+}
+
+.contact__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.contact__desc {
+  max-width: 48ch;
+}
+
+.contact__messengers {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-top: var(--space-xs);
+}
+
+.contact__email {
+  font-size: var(--text-body-sm);
+  color: var(--color-text-muted);
+  margin-top: var(--space-xs);
+}
+
+.contact__email-link {
+  color: var(--color-text-primary);
+  border-bottom: 1px solid var(--color-border-default);
+  transition: border-color var(--transition-base), color var(--transition-base);
+}
+
+.contact__email-link:hover {
+  color: var(--color-text-accent);
+  border-color: var(--color-accent-primary);
+}
+
+.contact__form-card {
+  padding: var(--space-lg);
+  background-color: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* Matches Figma InputField Component Set */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.field__label {
+  font-size: var(--text-body-sm);
+  color: var(--color-text-secondary);
+}
+
+.field__control {
+  width: 100%;
+  min-height: 48px;
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  color: var(--color-text-primary);
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.field__control::placeholder {
+  color: var(--color-text-muted);
+}
+
+.field__control:focus {
+  outline: none;
+  border-color: var(--color-border-focus);
+  box-shadow: 0 0 0 3px rgba(158, 126, 92, 0.14);
+}
+
+.field__textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.contact-form__error {
+  font-size: var(--text-body-sm);
+  color: var(--color-status-error);
+}
+
+.contact__success {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding-block: var(--space-md);
+}
+
+.contact__success-badge {
+  color: var(--color-status-success);
+}
+
+.contact__success-text {
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+}
+
+@media (min-width: 640px) {
+  .contact__messengers {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .contact__form-card {
+    padding: var(--space-xl);
+  }
+}
+
+@media (min-width: 1024px) {
+  .contact__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3xl);
+  }
+}
