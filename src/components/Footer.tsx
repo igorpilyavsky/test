@@ -2,6 +2,10 @@ import { CONTACT_LINKS } from '../data/siteData';
 import './Footer.css';
 
 export function Footer() {
+  const handleScrollTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
     <footer className="site-footer">
       <div className="container site-footer__inner">
@@ -27,9 +31,13 @@ export function Footer() {
           >
             Telegram
           </a>
-          <a href="#top" className="site-footer__link site-footer__top">
+          <button
+            type="button"
+            className="site-footer__link site-footer__top"
+            onClick={handleScrollTop}
+          >
             Догори ↑
-          </a>
+          </button>
         </div>
       </div>
     </footer>

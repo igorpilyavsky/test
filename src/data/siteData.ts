@@ -127,7 +127,6 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
 ];
 
 export const ABOUT_FACTS = [
-  { value: '6+ років', label: 'у портретній та весільній фотографії' },
   { value: 'Умань та Україна', label: 'студійні, паркові та виїзні зйомки' },
   { value: '7–14 днів', label: 'дбайлива віддача готової серії' },
 ] as const;

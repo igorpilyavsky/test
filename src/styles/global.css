@@ -19,6 +19,7 @@ body {
   color: var(--color-text-primary);
   background-color: var(--color-bg-canvas);
   overflow-x: hidden;
+  transition: background-color var(--transition-base), color var(--transition-base);
 }
 
 img {

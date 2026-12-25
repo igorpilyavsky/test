@@ -1,11 +1,13 @@
 /*
- * Design System Tokens — Warm Minimalism (Теплий мінімалізм)
+ * Design System Tokens — Warm Minimalism (Light & Dark)
  * Synced 1:1 with Figma file: Anastasiia Pyliavska — Photography Design System
  * fileKey: NeJYHFAgivWjZ6Xv3w0yrG
  */
 
 :root {
-  /* Primitives */
+  color-scheme: light;
+
+  /* Primitives — Warm Light */
   --primitive-warm-50: #faf8f5;
   --primitive-warm-100: #f4efe8;
   --primitive-warm-200: #e8dfd3;
@@ -21,10 +23,27 @@
   --primitive-status-success: #4e6e58;
   --primitive-status-error: #a84a3e;
 
-  /* Semantic Colors */
+  /* Primitives — Warm Dark */
+  --primitive-espresso-950: #171513;
+  --primitive-espresso-900: #1f1c19;
+  --primitive-espresso-800: #282420;
+  --primitive-espresso-750: #2f2a25;
+  --primitive-espresso-700: #332d27;
+  --primitive-espresso-600: #433c35;
+  --primitive-warm-text-light: #f5f1eb;
+  --primitive-sand-200: #c2b9ae;
+  --primitive-sand-300: #948b80;
+  --primitive-sand-320: #d8bc9b;
+  --primitive-sand-350: #cfaf8a;
+  --primitive-sand-380: #c4a480;
+  --primitive-status-success-dark: #7aa887;
+  --primitive-status-error-dark: #e07a6e;
+
+  /* Semantic Colors — Warm Light (default) */
   --color-bg-canvas: var(--primitive-warm-50);
   --color-bg-surface: var(--primitive-warm-100);
   --color-bg-elevated: var(--primitive-white);
+  --color-bg-header: rgba(250, 248, 245, 0.92);
   --color-bg-accent-soft: var(--primitive-warm-200);
   --color-bg-inverse: var(--primitive-charcoal-900);
   --color-bg-inverse-hover: var(--primitive-charcoal-800);
@@ -43,6 +62,7 @@
   --color-accent-hover: var(--primitive-sand-600);
   --color-status-success: var(--primitive-status-success);
   --color-status-error: var(--primitive-status-error);
+  --color-focus-ring: rgba(158, 126, 92, 0.16);
 
   /* Typography */
   --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
@@ -86,4 +106,35 @@
   --container-max: 1200px;
   --header-height-mobile: 64px;
   --header-height-desktop: 80px;
+}
+
+/* Warm Dark Theme — Synced 1:1 with Figma Collection: Color (Warm Dark) */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-bg-canvas: var(--primitive-espresso-950);
+  --color-bg-surface: var(--primitive-espresso-900);
+  --color-bg-elevated: var(--primitive-espresso-800);
+  --color-bg-header: rgba(23, 21, 19, 0.92);
+  --color-bg-accent-soft: var(--primitive-espresso-700);
+  --color-bg-inverse: var(--primitive-warm-100);
+  --color-bg-inverse-hover: var(--primitive-warm-200);
+
+  --color-text-primary: var(--primitive-warm-text-light);
+  --color-text-secondary: var(--primitive-sand-200);
+  --color-text-muted: var(--primitive-sand-300);
+  --color-text-accent: var(--primitive-sand-350);
+  --color-text-inverse: var(--primitive-espresso-950);
+
+  --color-border-subtle: var(--primitive-espresso-750);
+  --color-border-default: var(--primitive-espresso-600);
+  --color-border-focus: var(--primitive-sand-350);
+
+  --color-accent-primary: var(--primitive-sand-380);
+  --color-accent-hover: var(--primitive-sand-320);
+  --color-status-success: var(--primitive-status-success-dark);
+  --color-status-error: var(--primitive-status-error-dark);
+  --color-focus-ring: rgba(207, 175, 138, 0.2);
+
+  --shadow-soft: 0 10px 32px rgba(0, 0, 0, 0.35);
 }

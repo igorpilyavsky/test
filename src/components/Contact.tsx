@@ -51,17 +51,58 @@ export function Contact({ selectedPackage }: ContactProps) {
               href={CONTACT_LINKS.telegramUrl}
               target="_blank"
               rel="noreferrer"
-              className="btn btn--secondary"
+              className="btn btn--secondary contact__social-btn"
             >
-              Telegram · {CONTACT_LINKS.telegramHandle}
+              <svg
+                className="contact__social-icon"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M21 5L2.9 12.1c-.8.3-.8 1.4 0 1.7l4.5 1.5 1.8 5.2c.2.7 1.1.9 1.6.4l2.7-2.6 4.7 3.4c.6.4 1.4.1 1.6-.6L22.5 6.4C22.7 5.5 21.8 4.7 21 5Z"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinejoin="round"
+                />
+                <path
+                  d="M7.4 15.3L17.5 8.5"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                />
+              </svg>
+              <span>Telegram · {CONTACT_LINKS.telegramHandle}</span>
             </a>
             <a
               href={CONTACT_LINKS.instagramUrl}
               target="_blank"
               rel="noreferrer"
-              className="btn btn--secondary"
+              className="btn btn--secondary contact__social-btn"
             >
-              Instagram · {CONTACT_LINKS.instagramHandle}
+              <svg
+                className="contact__social-icon"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <rect
+                  x="3"
+                  y="3"
+                  width="18"
+                  height="18"
+                  rx="5"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                />
+                <circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth="1.5" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+              </svg>
+              <span>Instagram · {CONTACT_LINKS.instagramHandle}</span>
             </a>
           </div>
 

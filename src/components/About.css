@@ -64,7 +64,7 @@
 
 @media (min-width: 640px) {
   .about__facts {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: var(--space-lg);
   }
 }

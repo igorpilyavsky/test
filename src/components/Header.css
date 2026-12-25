@@ -2,10 +2,11 @@
   position: sticky;
   top: 0;
   z-index: 40;
-  background-color: rgba(250, 248, 245, 0.92);
+  background-color: var(--color-bg-header);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--color-border-subtle);
+  transition: background-color var(--transition-base), border-color var(--transition-base);
 }
 
 .site-header__inner {
@@ -13,7 +14,7 @@
   align-items: center;
   justify-content: space-between;
   min-height: var(--header-height-mobile);
-  gap: var(--space-md);
+  gap: var(--space-sm);
 }
 
 .site-header__brand {
@@ -33,7 +34,33 @@
 .site-header__actions {
   display: flex;
   align-items: center;
-  gap: var(--space-sm);
+  gap: var(--space-xs);
+}
+
+/* Matches Figma ThemeToggle Component Set */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-bg-elevated);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-text-primary);
+  transition: background-color var(--transition-base),
+    border-color var(--transition-base),
+    color var(--transition-base),
+    transform var(--transition-base);
+}
+
+.theme-toggle:hover {
+  border-color: var(--color-accent-primary);
+  background-color: var(--color-bg-surface);
+}
+
+.theme-toggle:active {
+  transform: scale(0.95);
 }
 
 .site-header__burger {
@@ -116,6 +143,15 @@
     display: flex;
     align-items: center;
     gap: var(--space-xl);
+  }
+
+  .site-header__actions {
+    gap: var(--space-sm);
+  }
+
+  .theme-toggle {
+    width: 38px;
+    height: 38px;
   }
 
   .site-header__link {
